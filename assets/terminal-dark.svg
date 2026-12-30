@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 573" width="720" height="573" role="img" aria-label="Terminal: Allen Arriaga, Informatics (Data Science) at UMass Amherst, Boston MA. I design, build and ship full-stack apps for web and mobile. I like building tools that make everyday decisions easier. 2026: 2,661 contributions, 195 pull requests merged, 29 day longest streak. Languages by size: TypeScript 70%, JavaScript 13%, SQL 9%, Python 3%, Swift 3%.">
+<style>
+text{font:16px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;white-space:pre}
+.b{font-weight:700}.fg{fill:#e6edf3}.dim{fill:#9198a1}.acc{fill:#3fb950}.key{fill:#79c0ff}
+.on{animation:on .01s linear both}
+.grow{animation:type .7s ease-out both}
+.cur{animation:blink 1.1s steps(1) infinite}
+@keyframes on{from{opacity:0}to{opacity:1}}
+@keyframes type{from{width:0}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.on,.cur,.type,.grow{animation:none!important}}
+</style>
+<defs><clipPath id="c0"><rect class="type" style="animation:type 0.27s steps(6) 0.75s both" x="45.2" y="54.0" width="57.6" height="26"/></clipPath><clipPath id="c4"><rect class="type" style="animation:type 0.58s steps(13) 2.11s both" x="45.2" y="146.3" width="124.8" height="26"/></clipPath><clipPath id="c8"><rect class="type" style="animation:type 0.94s steps(21) 3.78s both" x="45.2" y="238.6" width="201.6" height="26"/></clipPath><clipPath id="c13"><rect class="type" style="animation:type 0.85s steps(19) 5.94s both" x="45.2" y="356.9" width="182.4" height="26"/></clipPath><clipPath id="win"><rect width="720" height="573" rx="10"/></clipPath></defs>
+<g clip-path="url(#win)"><rect width="720" height="573" fill="#0d1117"/><rect width="720" height="40" fill="#161b22"/><path d="M0 40H720" stroke="#30363d"/></g>
+<rect x=".5" y=".5" width="719" height="572" rx="10" fill="none" stroke="#30363d"/>
+<circle cx="24" cy="20" r="6" fill="#ff5f57"/><circle cx="44" cy="20" r="6" fill="#febc2e"/><circle cx="64" cy="20" r="6" fill="#28c840"/><text class="dim" x="360.0" y="25" text-anchor="middle" style="font-size:13px">allen@boston: ~</text>
+<text class="on acc b" style="animation-delay:0.50s" x="26" y="74.0">$</text>
+<text class="fg" clip-path="url(#c0)" x="45.2" y="74.0" textLength="57.6">whoami</text>
+<text class="on fg b" style="animation-delay:1.22s" x="26.0" y="100.0">Allen Arriaga</text>
+<text class="on dim" style="animation-delay:1.34s" x="26.0" y="126.0">Informatics (Data Science) @ UMass Amherst, Boston MA</text>
+<text class="on acc b" style="animation-delay:1.86s" x="26" y="166.3">$</text>
+<text class="fg" clip-path="url(#c4)" x="45.2" y="166.3" textLength="124.8">cat about.txt</text>
+<text class="on fg" style="animation-delay:2.89s" x="26.0" y="192.3">I design, build and ship full-stack apps for web and mobile.</text>
+<text class="on fg" style="animation-delay:3.01s" x="26.0" y="218.3">I like building tools that make everyday decisions easier.</text>
+<text class="on acc b" style="animation-delay:3.53s" x="26" y="258.6">$</text>
+<text class="fg" clip-path="url(#c8)" x="45.2" y="258.6" textLength="201.6">git stats --year 2026</text>
+<text class="on key b" style="animation-delay:4.93s" x="26.0" y="284.6">2,661</text>
+<text class="on fg" style="animation-delay:4.93s" x="93.2" y="284.6">contributions</text>
+<text class="on key b" style="animation-delay:5.05s" x="45.2" y="310.6">195</text>
+<text class="on fg" style="animation-delay:5.05s" x="93.2" y="310.6">pull requests merged</text>
+<text class="on key b" style="animation-delay:5.17s" x="54.8" y="336.6">29</text>
+<text class="on fg" style="animation-delay:5.17s" x="93.2" y="336.6">day streak (longest)</text>
+<text class="on acc b" style="animation-delay:5.69s" x="26" y="376.9">$</text>
+<text class="fg" clip-path="url(#c13)" x="45.2" y="376.9" textLength="182.4">languages --by-size</text>
+<text class="on fg" style="animation-delay:7.00s" x="26" y="402.9">TypeScript</text>
+<rect class="on" style="animation-delay:7.00s" x="150.8" y="391.9" width="364.8" height="12" rx="3" fill="#30363d"/>
+<rect class="grow" style="animation-delay:7.00s" x="150.8" y="391.9" width="255.4" height="12" rx="3" fill="#3fb950"/>
+<text class="on fg" style="animation-delay:7.00s" x="563.6" y="402.9" text-anchor="end">70%</text>
+<text class="on fg" style="animation-delay:7.12s" x="26" y="428.9">JavaScript</text>
+<rect class="on" style="animation-delay:7.12s" x="150.8" y="417.9" width="364.8" height="12" rx="3" fill="#30363d"/>
+<rect class="grow" style="animation-delay:7.12s" x="150.8" y="417.9" width="47.4" height="12" rx="3" fill="#3fb950"/>
+<text class="on fg" style="animation-delay:7.12s" x="563.6" y="428.9" text-anchor="end">13%</text>
+<text class="on fg" style="animation-delay:7.24s" x="26" y="454.9">SQL</text>
+<rect class="on" style="animation-delay:7.24s" x="150.8" y="443.9" width="364.8" height="12" rx="3" fill="#30363d"/>
+<rect class="grow" style="animation-delay:7.24s" x="150.8" y="443.9" width="32.8" height="12" rx="3" fill="#3fb950"/>
+<text class="on fg" style="animation-delay:7.24s" x="563.6" y="454.9" text-anchor="end">9%</text>
+<text class="on fg" style="animation-delay:7.36s" x="26" y="480.9">Python</text>
+<rect class="on" style="animation-delay:7.36s" x="150.8" y="469.9" width="364.8" height="12" rx="3" fill="#30363d"/>
+<rect class="grow" style="animation-delay:7.36s" x="150.8" y="469.9" width="10.9" height="12" rx="3" fill="#3fb950"/>
+<text class="on fg" style="animation-delay:7.36s" x="563.6" y="480.9" text-anchor="end">3%</text>
+<text class="on fg" style="animation-delay:7.48s" x="26" y="506.9">Swift</text>
+<rect class="on" style="animation-delay:7.48s" x="150.8" y="495.9" width="364.8" height="12" rx="3" fill="#30363d"/>
+<rect class="grow" style="animation-delay:7.48s" x="150.8" y="495.9" width="10.9" height="12" rx="3" fill="#3fb950"/>
+<text class="on fg" style="animation-delay:7.48s" x="563.6" y="506.9" text-anchor="end">3%</text>
+<text class="on acc b" style="animation-delay:8.29s" x="26" y="547.2">$</text>
+<g class="on" style="animation-delay:8.29s"><rect class="cur" x="45.2" y="533.2" width="9.6" height="18" fill="#e6edf3"/></g>
+</svg>
